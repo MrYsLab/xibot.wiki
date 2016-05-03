@@ -3,6 +3,6 @@
 * Usage
   * [GUI]()
   * [RedBot Controller]()
-* Protocol Messages
+* [Protocol Messages](https://github.com/MrYsLab/xibot/wiki/Protocol-Messages)
   * [Published by GUI]()
   * [Published by RedBot Controller]()
