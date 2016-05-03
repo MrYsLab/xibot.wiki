@@ -1,1 +1,12 @@
-a
+The GUI publishes with a topic of 'robot' with a robot ID attached. For example: 'robot1'.
+
+The command payloads are:
+
+**Stop Command:**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;    {"command": "stop", "stop_type": "stop type}
+
+Where _"stop type"_ is either coast or brake.
+
+**Move Command:**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; {"command": "move_robot", "direction": direction, "speed": speed}
+
+Where direction is: forward, reverse, left, right, spin_left, spin_right and speed is a numerical value between 0 and 100.
+
