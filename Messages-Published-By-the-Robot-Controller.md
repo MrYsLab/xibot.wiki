@@ -17,3 +17,5 @@ The command payloads are:
 **Accelerometer Orientation:"**:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{'robot_id': self.robot_id, 'info_type': 'accel_pl', 'state': 'Flat' | 'Tilt Up' | 'Tilt Down' | 'Tilt Left' | 'Tilt Right'}
 
 **Accelerometer Bumped State:"**:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{'robot_id': self.robot_id, 'info_type': 'accel_tap', 'state': 'True' | 'False'}
+
+**Wheel Encoder Report:"**:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{'robot_id': self.robot_id, 'info_type': 'encoders', 'left': integer number of ticks, 'right': integer number of ticks}
