@@ -1,4 +1,4 @@
-The GUI publishes with a topic of 'robot' with a robot ID attached. For example: 'robot1'.
+The GUI publishes with a topic of 'robot' with a robot ID attached. For example: 'robot1'. Each robot controller would subscribe to messages for its robot ID.
 
 The command payloads are:
 
