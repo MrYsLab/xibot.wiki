@@ -5,6 +5,7 @@
     * [Installing The Arduino IDE](https://github.com/MrYsLab/xideco/wiki/Installing-the-Arduino-IDE)
     * [Upload FirmataPlusRB or FirmataPlusRBPixy](https://github.com/MrYsLab/rb4s/wiki/Uploading-FirmataPlusRB-to-the-RedBot-Controller-Board)
     * [Pip Install Required Packages](https://github.com/MrYsLab/xibot/wiki/Pip-Install-Required-Packages)
+  * [Installing XiBot]()
 * Usage
   * [Xideco Router]()
   * [GUI]()
