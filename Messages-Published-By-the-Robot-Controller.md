@@ -8,6 +8,8 @@ The command payloads are:
 
 **Line Follower:**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  {'robot_id': self.robot_id, 'info_type': 'ir1' | 'ir2' | 'ir3', 'data': integer value of 0-1024}
 
-**User Button State Change"**:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; {'robot_id': self.robot_id, 'info_type': 'push_button', 'state': 'On' | 'Off'}
+**User Button State Change:"**:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; {'robot_id': self.robot_id, 'info_type': 'push_button', 'state': 'On' | 'Off'}
 
-**Toggle Led"**:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; {"command": "set_led", "state": 0=Off, 1=On}
+**Accelrometer Axis Value Change?"**:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; {'robot_id': self.robot_id, 'info_type': 'accel_axis', "xg": datax, "yg": datay, "zg": dataz,
+                   "raw_x": x, "raw_y": y, "raw_z": z,
+                   "angle_x": angle_xz, "angle_y": angle_xy, "angle_z": angle_yz}
