@@ -1,6 +1,6 @@
 * [Home](https://github.com/MrYsLab/xibot/wiki)
 * [Installation Instructions]()
-* [Usage]
+* Usage
   * [GUI]()
   * [RedBot Controller]()
 * Protocol Messages
