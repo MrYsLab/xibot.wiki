@@ -4,5 +4,5 @@
   * [GUI]()
   * [RedBot Controller]()
 * Protocol Messages
-  * Published by GUI()
-  * Published by RedBot Controller()
+  * [Published by GUI]()
+  * [Published by RedBot Controller]()
