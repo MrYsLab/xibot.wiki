@@ -10,3 +10,8 @@ Where _"stop type"_ is either coast or brake.
 
 Where direction is: forward, reverse, left, right, spin_left, spin_right and speed is a numerical value between 0 and 100.
 
+**Play Tone":&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; {"command": "play_tone", "freq": in Herz,
+                   "duration": duration in milleseconds}
+
+**Toggle Led":&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; {"command": "set_led", "state": 0=Off, 1=On}
+
