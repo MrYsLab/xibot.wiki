@@ -13,3 +13,7 @@ The command payloads are:
 **Accelerometer Axis Value Change:"**:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; {'robot_id': self.robot_id, 'info_type': 'accel_axis', "xg": floating point value, "yg": floating point value, "zg": floating point value,
                    "raw_x": floating point value, "raw_y": floating point value, "raw_z": floating point value,
                    "angle_x": floating point value, "angle_y": floating point value, "angle_z": floating point value}
+
+**Accelerometer Orientation:"**:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{'robot_id': self.robot_id, 'info_type': 'accel_pl', 'state': 'Flat' | 'Tilt Up' | 'Tilt Down' | 'Tilt Left' | 'Tilt Right'}
+
+**Accelerometer Bumped State:"**:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{'robot_id': self.robot_id, 'info_type': 'accel_tap', 'state': 'True' | 'False'}
