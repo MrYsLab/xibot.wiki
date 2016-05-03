@@ -1,5 +1,5 @@
 * [Home](https://github.com/MrYsLab/xibot/wiki)
-* [Prerequisites]()
+* [Prerequisites](https://github.com/MrYsLab/xibot/wiki/Prerequisites)
 * [Installation Instructions](https://github.com/MrYsLab/xibot/wiki/Installation-Instructions)
 * Usage
   * [Xideco Router]()
