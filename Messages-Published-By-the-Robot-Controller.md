@@ -14,24 +14,24 @@ The command payloads are:
 
       {'robot_id': self.robot_id, 'info_type': 'ir1' | 'ir2' | 'ir3', 'data': integer value of 0-1024}
 
-**User Button State Change:"**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+**User Button State Change:**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
 
       {'robot_id': self.robot_id, 'info_type': 'push_button', 'state': 'On' | 'Off'}
 
-**Accelerometer Axis Value Change:"**:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+**Accelerometer Axis Value Change:**:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
 
      {'robot_id': self.robot_id, 'info_type': 'accel_axis', "xg": floating point value, "yg": floating point value, "zg": floating point value,
                    "raw_x": floating point value, "raw_y": floating point value, "raw_z": floating point value,
                    "angle_x": floating point value, "angle_y": floating point value, "angle_z": floating point value}
 
-**Accelerometer Orientation:"**:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+**Accelerometer Orientation:**:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
      {'robot_id': self.robot_id, 'info_type': 'accel_pl', 'state': 'Flat' | 'Tilt Up' | 'Tilt Down' | 'Tilt Left' | 'Tilt Right'}
 
-**Accelerometer Bumped State:"**:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+**Accelerometer Bumped State:**:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
      {'robot_id': self.robot_id, 'info_type': 'accel_tap', 'state': 'True' | 'False'}
 
-**Wheel Encoder Report:"**:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+**Wheel Encoder Report:**:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
      {'robot_id': self.robot_id, 'info_type': 'encoders', 'left': integer number of ticks, 'right': integer number of ticks}
