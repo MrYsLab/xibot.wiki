@@ -1,16 +1,13 @@
-The Robot publishes with a topic of 'reporter'
+The Robot publishes with a topic of 'reporter' The GUI would identify which robot is reporting by looking at the 'robot_id' field. This field is populated with the keyword robot with the robot ID appended. For example, 'robot1'.
 
 The command payloads are:
 
-**Stop Command:**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;    {"command": "stop", "stop_type": "stop type}
+**Left Bumper State Change:**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;    {'robot_id': self.robot_id, 'info_type': 'left_bumper', 'state': Bumped | Off}
 
-Where _"stop type"_ is either coast or brake.
+**Right Bumper State Change:**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;    {'robot_id': self.robot_id, 'info_type': 'right_bumper', 'state': Bumped | Off}
 
-**Move Command:**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; {"command": "move_robot", "direction": direction, "speed": speed}
+**Line Follower:**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  {'robot_id': self.robot_id, 'info_type': 'ir1' | 'ir2' | 'ir3', 'data': integer value of 0-1024}
 
-Where direction is: forward, reverse, left, right, spin_left, spin_right and speed is a numerical value between 0 and 100.
-
-**Play Tone"**:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; {"command": "play_tone", "freq": in Herz,
-                   "duration": duration in milleseconds}
+**User Button State Change"**:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; {'robot_id': self.robot_id, 'info_type': 'push_button', 'state': 'On' | 'Off'}
 
 **Toggle Led"**:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; {"command": "set_led", "state": 0=Off, 1=On}
