@@ -1,5 +1,4 @@
 * [Home](https://github.com/MrYsLab/xibot/wiki)
-
 * [Installation Instructions](https://github.com/MrYsLab/xibot/wiki/Installation-Instructions)
   * [Prerequisites](https://github.com/MrYsLab/xibot/wiki/Prerequisites)
     * [Installing Python 3.5](https://github.com/MrYsLab/xideco/wiki/Installing-Python-3.5)
