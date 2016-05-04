@@ -1,5 +1,27 @@
-The XiBot Router must be the first component to be invoked. All XiBot compatible components connect to the Router's well know IP address and subscriber and publisher ports.
+The XiBot Router (xibrt.py) must be the first component to be invoked. All XiBot compatible components connect to the Router's well know IP address and subscriber and publisher ports.
 
+After download and unzipping the code
+xirbt.py may be found at:
+
+`
+xibot-master/router/xir
+`
+
+**Running On The Same Computer As The Router**
+
+Go to the _xibot-master/gui/xitk_ directory and type:
+
+`
+python3 xitk.py
+`
+
+or
+
+`
+python xitk.py
+`
+
+You should a banner announcing the IP address of the router it will try to connect to. It should match the address announced when xirt was invoked.
 
 To start the router, open a command window and type:
 
