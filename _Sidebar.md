@@ -10,6 +10,7 @@
   * [Xideco Router](https://github.com/MrYsLab/xibot/wiki/Starting-the-Xideco-Router)
   * [GUI](https://github.com/MrYsLab/xibot/wiki/Running-the-GUI)
   * [RedBot Controller](https://github.com/MrYsLab/xibot/wiki/Running-the-RedBot-Controller)
+  * [Message Monitor](https://github.com/MrYsLab/xibot/wiki/Message-Monitor)
 * [Protocol Messages](https://github.com/MrYsLab/xibot/wiki/Protocol-Messages)
   * [Messages Published by GUI](https://github.com/MrYsLab/xibot/wiki/Messages-Published-By-The-GUI)
   * [Messages Published by RedBot Controller](https://github.com/MrYsLab/xibot/wiki/Messages-Published-By-the-Robot-Controller)
