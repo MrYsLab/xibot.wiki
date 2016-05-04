@@ -61,4 +61,7 @@ If a message is available, the message is decoded and then processed. When that 
 Both the tkinter eventloop and the ZeroMQ event loops are being satisfied in a synchronized fashion, allowing both to coexist.
 
 
-**Inegrating With The asycnio eventloop**
+**Integrating With The asycnio eventloop**
+
+To satisfy both the asyncio eventloop and the ZeroMQ event loop, we need to convert the ZeroMQ _recv_multipart_
+into a non-blocking asyncio compatible call. To this we need to wrap _recv_multipart_ in an _asyncio future_. 
