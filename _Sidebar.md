@@ -14,4 +14,4 @@
 * [Protocol Messages](https://github.com/MrYsLab/xibot/wiki/Protocol-Messages)
   * [Messages Published by GUI](https://github.com/MrYsLab/xibot/wiki/Messages-Published-By-The-GUI)
   * [Messages Published by RedBot Controller](https://github.com/MrYsLab/xibot/wiki/Messages-Published-By-the-Robot-Controller)
-  * [ A Discussion on Integrating XideKit Components with External Event Loops]()
+* [ A Discussion on Integrating XideKit Components with External Event Loops](https://github.com/MrYsLab/xibot/wiki/Integrating-XideKit-Components-with-External-Event-Loops)
