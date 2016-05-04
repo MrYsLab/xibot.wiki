@@ -1,4 +1,16 @@
-'pymata-aio>=2.8',
-                          'aiohttp>=0.19.0',
-                          'pyzmq>=15.1.0',
-                          'umsgpack>=0.1.0',
+Several Python packages are required by XiBot. To install these libraries type the following into a command window:
+
+`
+pip install pyamata-aio
+`
+
+`
+pip install pyzmq
+`
+
+`
+pip install umsgpack
+`
+
+
+                       
