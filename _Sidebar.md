@@ -1,5 +1,5 @@
 * [Home](https://github.com/MrYsLab/xibot/wiki)
-* [About XiBot]()
+* [About XiBot](https://github.com/MrYsLab/xibot/wiki/About-Xibot)
 * System Prerequisites
   * [Installing Python 3.5](https://github.com/MrYsLab/xibot/wiki/Installing-Python-3.5)
   * [Installing The Arduino IDE](https://github.com/MrYsLab/xibot/wiki/Installing-the-Arduino-IDE)
