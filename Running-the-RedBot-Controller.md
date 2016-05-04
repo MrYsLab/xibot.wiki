@@ -4,7 +4,22 @@ The XiBot RedBot Controller is called xirb. After downloading and unzipping the 
 xibot-master/redbot
 `
 
+To see the command line options for xirb, use the -h command line option:
+```
+$$ ./xirb.py -h
+usage: xirb.py [-h] [-a W_IP_ADDR] [-b ROBOT_ID] [-k HANDSHAKE] [-p COMPORT]
+               [-r ROUTER_IP_ADDRESS] [-w W_IP_PORT]
 
+optional arguments:
+  -h, --help            show this help message and exit
+  -a W_IP_ADDR          WiFly IP Address
+  -b ROBOT_ID           Values of 1-3
+  -k HANDSHAKE          WiFly Handshake string
+  -p COMPORT            Arduino COM port - e.g. /dev/ttyACMO or COM3
+  -r ROUTER_IP_ADDRESS  Router IP Address
+  -w W_IP_PORT          WiFly IP Port
+
+```
 ###**Running The RedBot Controller On The Same Computer As The Router**
 
 Go to the _xibot-master/redbot directory and type:
