@@ -1,4 +1,4 @@
-XideKit encapsulates and uses the ZeroMQ event loop for sending and receiving messages. It may be necessary to integrate this functionality with external event loops, such as the tkinter mainloop in the case of the GUI, or the Python asyncio event loop, in the case of the RedBot Controller. Integrating multiple event loops can lead to a deadly embrace condition, locking up the system.
+XideKit encapsulates and uses the ZeroMQ event loop for sending and receiving messages. It may be necessary to integrate this functionality with external event loops, such as the _tkinter mainloop_ in the case of the GUI, or the _Python asyncio event loop_, in the case of the RedBot Controller. Integrating multiple event loops can lead to a deadly embrace condition, locking up the system.
 
 The following is a discussion of how XiBot integrated with both the tkinter mainloop and the asyncio eventloop.
 
@@ -16,7 +16,7 @@ Let's look at some code at the end of the __init__ method for xitk
 ```
 
 
-Just before we call the _mainloop_, we issue a call to root.after that calls the user provided method, _get_message_.
+Just before we call the _mainloop_, we issue a call to _root.after_ that calls the user provided method, _get_message_.
 
 The first parameter of after is the number of milliseconds to wait before interrupting the mainloop and then calling the method specified as the second parameter.
 
@@ -64,7 +64,7 @@ Both the tkinter eventloop and the ZeroMQ event loops are being satisfied and ru
 **Integrating With The asycnio eventloop**
 
 To satisfy both the asyncio eventloop and the ZeroMQ event loop, we need to convert the call to ZeroMQ _recv_multipart_
-into a non-blocking asyncio compatible call. To accomplish this we need to wrap _recv_multipart_ in an _asyncio future_. The future waits for some action to occur sometime in the future while not blocking.
+into a non-blocking asyncio compatible call. To accomplish this we need to wrap _recv_multipart_ in an _asyncio future_. The future waits for some action to occur sometime in the future while allowing the asyncio eventloop to continue processing.
 
 Let's look at some code again.
 
