@@ -22,7 +22,7 @@ optional arguments:
 ```
 ###**Running The RedBot Controller On The Same Computer As The Router**
 
-Go to the _xibot-master/redbot directory and type:
+Go to the _xibot-master/redbot directory, open a command window and type:
 
 `
 python3 xirb.py
