@@ -25,6 +25,6 @@ or if xirb.py is executable
 ./xirb.py
 `
 
-You should see a banner announcing the IP address of the router it will try to connect to. It should match the address announced when xibrt was invoked.
+You should see a banner announcing the IP address of the router it will try to connect to. It should match the address announced when xibrt was invoked. It the connection to the RedBot is successful, the number of pins discovered will be announced.
 
-![](https://github.com/MrYsLab/xibot/blob/master/documentation/images/xirb12.png)
+![](https://github.com/MrYsLab/xibot/blob/master/documentation/images/xirb1.png)
