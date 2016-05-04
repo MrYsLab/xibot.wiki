@@ -6,7 +6,7 @@ xibot-master/redbot
 
 To see the command line options for xirb, use the -h command line option:
 ```
-$$ ./xirb.py -h
+$ ./xirb.py -h
 usage: xirb.py [-h] [-a W_IP_ADDR] [-b ROBOT_ID] [-k HANDSHAKE] [-p COMPORT]
                [-r ROUTER_IP_ADDRESS] [-w W_IP_PORT]
 
@@ -46,8 +46,6 @@ You should see a banner announcing the IP address of the router it will try to c
 
 ###**Running The RedBot Controller On A Different Computer Than The Router**
 
-There are 2 positional parameters that may be passed into xirb when it is invoked. 
 
-The first parameter is used to set the IP address of a WiFly module, and the second is used to set the address of the router.
 
 Both parameters
