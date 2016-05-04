@@ -16,11 +16,11 @@ Let's look at some code at the end of the __init__ method for xitk
 ```
 
 
-Just before we call the mainloop, we issue a call to root.after that calls the user provided method, _get_message_.
+Just before we call the _mainloop_, we issue a call to root.after that calls the user provided method, _get_message_.
 
 The first parameter of after is the number of milliseconds to wait before interrupting the mainloop and then calling the method specified as the second parameter.
 
-Here is the code for the get_message method:
+Here is the code for the _get_message_ method:
 
 
 ```
@@ -54,7 +54,7 @@ Here is the code for the get_message method:
             sys.exit(0)
 ```
 
-The get_message method issues a ZeroMQ call to check if there any messages available. If there are none, ZeroMQ raises an Again exception. The exception handler re-arms the _after_ method to try again in 1 ms. 
+The _get_message_ method issues a ZeroMQ call to check if there any messages available. If there are none, ZeroMQ raises an _Again exception_. The exception handler re-arms the _after_ method to try again in 1 ms. 
 
 If a message is available, the message is decoded and then processed. When that is complete _after_ is again rearmed. 
 
