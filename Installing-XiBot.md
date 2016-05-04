@@ -1,1 +1,1 @@
-Go to 
+Go to the [XiBot repository page](https://github.com/MrYsLab/xibot) and click on the 
