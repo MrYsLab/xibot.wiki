@@ -21,7 +21,14 @@ python xitk.py
 
 You should see a banner announcing the IP address of the router it will try to connect to. It should match the address announced when xibrt was invoked.
 
-The GUI should appear on your screen and you should proceed to invoking the [RedBot Controller](https://github.com/MrYsLab/xibot/wiki/Running-the-RedBot-Controller).
+![](https://github.com/MrYsLab/xibot/blob/master/documentation/images/xitk2.png)
+
+The GUI should appear on your screen.
+
+![](https://github.com/MrYsLab/xibot/blob/master/documentation/images/xitk.png)
+
+
+Proceed to invoking the [RedBot Controller](https://github.com/MrYsLab/xibot/wiki/Running-the-RedBot-Controller).
 
 **Running The GUI On A Different Computer Than The Router**
 
