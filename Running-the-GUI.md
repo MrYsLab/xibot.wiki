@@ -19,6 +19,12 @@ or
 python xitk.py
 `
 
+or if xitk.py is executable
+
+`
+./xitk.py
+`
+
 You should see a banner announcing the IP address of the router it will try to connect to. It should match the address announced when xibrt was invoked.
 
 ![](https://github.com/MrYsLab/xibot/blob/master/documentation/images/xitk2.png)
