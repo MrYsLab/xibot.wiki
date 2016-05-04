@@ -16,7 +16,7 @@ optional arguments:
 
 ###**Running On The Same Computer As The Router**
 
-Go to the _xibot-master/gui/xitk_ directory and type:
+Go to the _xibot-master/gui/xitk_ directory, open a command window and type:
 
 `
 python3 xitk.py
