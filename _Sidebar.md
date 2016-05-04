@@ -1,5 +1,5 @@
 * [Home](https://github.com/MrYsLab/xibot/wiki)
-* [System Installation Requirements]
+* System Prerequisites
   * [Installing Python 3.5](https://github.com/MrYsLab/xibot/wiki/Installing-Python-3.5)
   * [Installing The Arduino IDE](https://github.com/MrYsLab/xibot/wiki/Installing-the-Arduino-IDE)
   * [Upload FirmataPlusRB or FirmataPlusRBPixy](https://github.com/MrYsLab/xibot/wiki/Uploading-FirmataPlusRB-or-FirmataPlusRBPixy-to-the-RedBot-Controller-Board)
