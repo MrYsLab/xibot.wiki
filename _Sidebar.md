@@ -8,7 +8,7 @@
   * [Installing XiBot](https://github.com/MrYsLab/xibot/wiki/Installing-XiBot)
 * Usage
   * [Xideco Router]()
-  * [GUI]()
+  * [GUI](https://github.com/MrYsLab/xibot/wiki/Running-the-GUI)
   * [RedBot Controller]()
 * [Protocol Messages](https://github.com/MrYsLab/xibot/wiki/Protocol-Messages)
   * [Messages Published by GUI](https://github.com/MrYsLab/xibot/wiki/Messages-Published-By-The-GUI)
