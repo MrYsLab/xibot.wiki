@@ -1,3 +1,30 @@
-### Running All Components on a Single Computer
+The XiBot RedBot Controller is called xirb. After downloading and unzipping the [XiBot distribution](https://github.com/MrYsLab/xibot/wiki/Installing-XiBot), xirb.py may be found at:
 
-### Running Components on Different Computers
+`
+xibot-master/redbot
+`
+
+
+###**Running On The Same Computer As The Router**
+
+Go to the _xibot-master/redbot directory and type:
+
+`
+python3 xirb.py
+`
+
+or
+
+`
+python xirb.py
+`
+
+or if xirb.py is executable
+
+`
+./xirb.py
+`
+
+You should see a banner announcing the IP address of the router it will try to connect to. It should match the address announced when xibrt was invoked.
+
+![](https://github.com/MrYsLab/xibot/blob/master/documentation/images/xirb12.png)
