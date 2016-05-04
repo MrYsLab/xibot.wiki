@@ -4,4 +4,4 @@ The Xideco Router is discussed [here].(https://github.com/MrYsLab/xibot/wiki/Sta
 
 The GUI is discussed [here](https://github.com/MrYsLab/xibot/wiki/Running-the-GUI)
 
-The RedBot Controller is discussed [here]()
+The RedBot Controller is discussed [here](https://github.com/MrYsLab/xibot/wiki/Running-the-RedBot-Controller)
