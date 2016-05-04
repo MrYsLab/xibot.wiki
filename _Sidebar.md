@@ -3,7 +3,7 @@
   * [Installing Python 3.5](https://github.com/MrYsLab/xibot/wiki/Installing-Python-3.5)
   * [Installing The Arduino IDE](https://github.com/MrYsLab/xibot/wiki/Installing-the-Arduino-IDE)
   * [Upload FirmataPlusRB or FirmataPlusRBPixy](https://github.com/MrYsLab/xibot/wiki/Uploading-FirmataPlusRB-or-FirmataPlusRBPixy-to-the-RedBot-Controller-Board)
-  * [Pip Install Required Packages](https://github.com/MrYsLab/xibot/wiki/Pip-Install-Required-Packages)
+  * [Install Xideco](https://github.com/MrYsLab/xibot/wiki/Pip-Install-Required-Packages)
   * [Installing XiBot](https://github.com/MrYsLab/xibot/wiki/Installing-XiBot)
 * [Usage](https://github.com/MrYsLab/xibot/wiki/Usage)
   * [Xideco Router](https://github.com/MrYsLab/xibot/wiki/Starting-the-Xideco-Router)
