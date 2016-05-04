@@ -4,6 +4,15 @@ The XiBot GUI is called xitk. After downloading and unzipping the [XiBot distrib
 xibot-master/gui/xitk
 `
 
+To see the command line options for xitk, use the -h command line option:
+```
+$ ./xitk.py -h
+usage: xitk.py [-h] [-r ROUTER_IP_ADDRESS]
+
+optional arguments:
+  -h, --help            show this help message and exit
+  -r ROUTER_IP_ADDRESS  Router IP Address
+```
 
 ###**Running On The Same Computer As The Router**
 
