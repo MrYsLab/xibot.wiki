@@ -24,6 +24,6 @@ Re-open the Arduino IDE. Select "Arduino Uno" from the Tools/Boards/Board Manage
 
 From the Tools/Port menu, select the port for the RedBot Controller.
 
-Select File/Examples/FirmataPlusRB/FiramataPlusRB and upload to your RedBot Controller Board.
+Select File/Examples/FirmataPlusRB/FiramataPlusRB, or File/Examples/FirmataPlusRBPixy/FiramataPlusRBPixy for [Pixy](http://charmedlabs.com/default/pixy-cmucam5/) support, and upload to your RedBot Controller Board
 
 ![standardfirmata](https://github.com/MrYsLab/rb4s/blob/gh-pages/images/firmataPlusRB.png)
