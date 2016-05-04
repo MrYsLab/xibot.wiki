@@ -1,7 +1,7 @@
 The XiBot Router (xibrt.py) must be the first component to be invoked. All XiBot compatible components connect to the Router's well know IP address and subscriber and publisher ports.
 
 After [downloading and unzipping the code](https://github.com/MrYsLab/xibot/wiki/Installing-XiBot),
-xirbt.py may be found in the following directory:
+xibrt.py may be found in the following directory:
 
 `
 xibot-master/router
