@@ -9,7 +9,7 @@ xirt
 
 You should see a screen similar to this.
 
-![](https://github.com/MrYsLab/xibot/blob/master/documentation/images/xirt.png)
+![](https://github.com/MrYsLab/xibot/blob/master/documentation/images/xibrt.png)
 
 For XiBot, ignore the statements about the port_map. **DO NOT CHANGE THS FILE!**  It will not harm anything, but the XiBot components do not use this file.
 
