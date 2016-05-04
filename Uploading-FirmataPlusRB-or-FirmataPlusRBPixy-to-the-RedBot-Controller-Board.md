@@ -1,4 +1,4 @@
-**_FirmataPlusRB_and FirmataPlusRBPixy ** are custom enhanced versions of StandardFirmata
+**_FirmataPlusRB_and FirmataPlusRBPixy_** are custom enhanced versions of StandardFirmata
 They providea support for:
 
 1. Wheel Encoder Support
