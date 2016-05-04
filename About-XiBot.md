@@ -4,7 +4,9 @@ XiBot can be configured so that all of its components can reside and run on a si
 
 Both xitk and xirb are derived from the [XideKit](https://github.com/MrYsLab/xideco/blob/master/xideco/xidekit/xidekit.py) class.
 
-XideKit encapsulates both [ZeroMQ](http://zeromq.org/) and [MessagePack](http://msgpack.org/index.html), simplifying the design and implementation of both xitk and xirb.
+XideKit encapsulates both [ZeroMQ](http://zeromq.org/) and [MessagePack](http://msgpack.org/index.html), simplifying the design and implementation of both xitk and xirb. ZeroMQ provides the publish/subscribe network transport mechanism allowing for the distribution of MessagePack command and telemetry protocol messages over a LAN. XideKit encodes and decodes MessagePack messages and seamlessly provides methods to receive and send these messages.
+
+Because ZeroMQ and MessagePack are available for a huge number of computer languages, it is possible to create components written in languages other than Python and have them participate within the system.
 
 For information on Xideco, you can read about its early days [here](http://mryslab.blogspot.com/search/label/IntroXideco).
 
