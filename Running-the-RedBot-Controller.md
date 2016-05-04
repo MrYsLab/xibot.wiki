@@ -5,7 +5,7 @@ xibot-master/redbot
 `
 
 
-###**Running On The Same Computer As The Router**
+###**Running The RedBot Controller On The Same Computer As The Router**
 
 Go to the _xibot-master/redbot directory and type:
 
@@ -29,4 +29,10 @@ You should see a banner announcing the IP address of the router it will try to c
 
 ![](https://github.com/MrYsLab/xibot/blob/master/documentation/images/xirb1.png)
 
-###**Running The GUI On A Different Computer Than The Router**
+###**Running The RedBot Controller On A Different Computer Than The Router**
+
+There are 2 positional parameters that may be passed into xirb when it is invoked. 
+
+The first parameter is used to set the IP address of a WiFly module, and the second is used to set the address of the router.
+
+Both parameters
