@@ -1,6 +1,5 @@
-The Xideco Router must be the first component to be invoked when using XiBot or any other Xideco based application. All Xideco/XideKit compatible components connect to the Router's well know IP address and subscriber and publisher ports.
+The XiBot Router must be the first component to be invoked. All XiBot compatible components connect to the Router's well know IP address and subscriber and publisher ports.
 
-The Xideco Router is an application that installed with the Xideco distribution. It has no command line options.
 
 To start the router, open a command window and type:
 
