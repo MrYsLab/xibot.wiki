@@ -1,1 +1,24 @@
-The XiBot GUI is called xitk. After downloading and unzipping the XiBot distribution
+The XiBot GUI is called xitk. After downloading and unzipping the [XiBot distribution](https://github.com/MrYsLab/xibot/wiki/Installing-XiBot), xitk.py may be found at:
+
+`
+xibot-master/gui/xitk
+`
+
+**Running On The Same Computer As The Router**
+
+Go to the _xibot-master/gui/xitk_ directory and type:
+
+`
+python3 xitk.py
+`
+
+or
+
+`
+python xitk.py
+`
+
+You should a banner announcing the IP address of the router it will try to connect to. It should match the address announced when xirt was invoked.
+
+The GUI should appear on your screen and you should proceed to invoking the [RedBot Controller]().
+
