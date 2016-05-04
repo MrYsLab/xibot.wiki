@@ -7,7 +7,7 @@
     * [Pip Install Required Packages](https://github.com/MrYsLab/xibot/wiki/Pip-Install-Required-Packages)
   * [Installing XiBot](https://github.com/MrYsLab/xibot/wiki/Installing-XiBot)
 * Usage
-  * [Xideco Router]()
+  * [Xideco Router](https://github.com/MrYsLab/xibot/wiki/Starting-the-Xideco-Router)
   * [GUI](https://github.com/MrYsLab/xibot/wiki/Running-the-GUI)
   * [RedBot Controller](https://github.com/MrYsLab/xibot/wiki/Running-the-RedBot-Controller)
 * [Protocol Messages](https://github.com/MrYsLab/xibot/wiki/Protocol-Messages)
