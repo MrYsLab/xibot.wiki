@@ -47,3 +47,7 @@ In this example, the router is running on a computer at 192.168.2.182. Simply ad
 `
 
 ![](https://github.com/MrYsLab/xibot/blob/master/documentation/images/xitk3.png)
+
+Again the GUI should appear. 
+
+Proceed to invoking the [RedBot Controller](https://github.com/MrYsLab/xibot/wiki/Running-the-RedBot-Controller).
