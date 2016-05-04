@@ -46,6 +46,13 @@ You should see a banner announcing the IP address of the router it will try to c
 
 ###**Running The RedBot Controller On A Different Computer Than The Router**
 
+To run the RedBot Controller on a computer that is different from the router, you will need to tell the RedBot Controller to use the router's IP address. To do so, add the IP address of the router to the command using "-r" command line option. 
 
+In this example, the router is running on a computer at 192.168.2.182. 
 
-Both parameters
+`
+./xirb.py -r 192.168.2.182
+`
+
+![](https://github.com/MrYsLab/xibot/blob/master/documentation/images/xirb2.png)
+
