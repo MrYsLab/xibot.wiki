@@ -12,9 +12,6 @@ You should see a screen similar to this.
 
 ![](https://github.com/MrYsLab/xibot/blob/master/documentation/images/xirt.png)
 
-Next, start the GUI.
-
 For XiBot, ignore the statements about the port_map. **DO NOT CHANGE THS FILE!**  It will not harm anything, but the XiBot components do not use this file.
 
-If all three XiBot components are run on the same machine, each will detect the IP address
-
+Next, start the [GUI](https://github.com/MrYsLab/xibot/wiki/Running-the-GUI).
