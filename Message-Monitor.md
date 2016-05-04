@@ -1,3 +1,56 @@
-### Running All Components on a Single Computer
+The XiBot Message Monitor is called monitor. After downloading and unzipping the [XiBot distribution](https://github.com/MrYsLab/xibot/wiki/Installing-XiBot), monitor.py may be found at:
 
-### Running Components on Different Computers
+`
+xibot-master/utilities
+`
+
+To see the command line options for monitor, use the -h command line option:
+```
+$ ./monitor.py -h
+usage: monitor.py [-h] [-r ROUTER_IP_ADDRESS]
+
+optional arguments:
+  -h, --help            show this help message and exit
+  -r ROUTER_IP_ADDRESS  Router IP Address
+
+```
+
+###**Running On The Same Computer As The Router**
+
+Go to the _xibot-master/utilities_ directory, open a command window and type:
+
+`
+python3 monitor.py
+`
+
+or
+
+`
+python monitor.py
+`
+
+or if monitor.py is executable
+
+`
+./monitor.py
+`
+
+You should see a banner announcing the IP address of the router it will try to connect to. It should match the address announced when xibrt was invoked.
+
+![](https://github.com/MrYsLab/xibot/blob/master/documentation/images/monitor.png)
+
+###**Running The GUI On A Different Computer Than The Router**
+
+To run the GUI on a computer that is different from the router, you will need to tell the GUI to use the router's IP address. To do so, add the IP address of the router to the command using "-r" command line option. 
+
+In this example, the router is running on a computer at 192.168.2.182. 
+
+`
+./xitk.py -r 192.168.2.182
+`
+
+![](https://github.com/MrYsLab/xibot/blob/master/documentation/images/xitk3.png)
+
+Again the GUI should appear. 
+
+Proceed to invoking the [RedBot Controller](https://github.com/MrYsLab/xibot/wiki/Running-the-RedBot-Controller).
