@@ -19,7 +19,7 @@ or
 python3 xibrt.py
 `
 
-You should see a screen similar to this.
+You should see a screen similar to this, announcing the IP Address and ports for the router.
 
 ![](https://github.com/MrYsLab/xibot/blob/master/documentation/images/xibrt.png)
 
