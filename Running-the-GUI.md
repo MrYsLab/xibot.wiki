@@ -47,12 +47,12 @@ Proceed to invoking the [RedBot Controller](https://github.com/MrYsLab/xibot/wik
 
 ###**Running The GUI On A Different Computer Than The Router**
 
-To run the GUI on a computer that is different from the router, you will need to tell the GUI to use the router's IP address. To do so, add the IP address of the router to the command. 
+To run the GUI on a computer that is different from the router, you will need to tell the GUI to use the router's IP address. To do so, add the IP address of the router to the command using "-r" command line option. 
 
 In this example, the router is running on a computer at 192.168.2.182. Simply add the IP address to the command (without any quotes)
 
 `
-./xitk.py 192.168.2.182
+./xitk.py -r 192.168.2.182
 `
 
 ![](https://github.com/MrYsLab/xibot/blob/master/documentation/images/xitk3.png)
