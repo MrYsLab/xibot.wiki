@@ -7,7 +7,7 @@ xibrt.py may be found in the following directory:
 xibot-master/router
 `
 
-To start the router, after going into the router directory, type:
+To start the router, open a command window and go to the router directory, then type:
 
 `
 python xibrt.py
