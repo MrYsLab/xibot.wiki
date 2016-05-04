@@ -1,3 +1,1 @@
-### Running All Components on a Single Computer
-
-### Running Components on Different Computers
+The XiBot GUI is called xitk. After downloading and unzipping the XiBot distribution
