@@ -12,5 +12,11 @@ pip install pyzmq
 pip install umsgpack
 `
 
+`
+pip install xideco
+`
+
+NOTE: Linux users may need to use sudo pip install
+
 
                        
