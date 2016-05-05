@@ -110,6 +110,8 @@ _**Direction Push Buttons**_
 
 Keyboard keypresses may be used instead of the on-screen buttons. A key legend is provided in the lower right portion of the GUI.
 
+**NOTE:** Depending on motor speed and other factors, the wheels may continue to spin after brakes are applied.
+
 _**Motor Speed Controls**_
 
 A separate slider is provided for straight line motion (forward and reverse) and turning motion (left, right and spin).
