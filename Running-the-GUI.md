@@ -126,7 +126,7 @@ Stop type can either be _coast_ or _full brake_.
 
 _**Encoder/Stop Option Selector**_
 
-The encoder/stop option allows one to select a maximum number of encoder ticks to be reached before the motors are automatically braked. Because of hysterisis, the number of ticks displayed in the encoder counts section may exceed the number selected.
+The encoder/stop option allows one to select a maximum number of encoder ticks to be reached before the motors are automatically braked. Because of hysterisis, after braking, the number of ticks displayed in the encoder counts section may exceed the number selected.
 
 This acts as a _one-shot_ and the option will need to be rearmed for repeated use.
 
