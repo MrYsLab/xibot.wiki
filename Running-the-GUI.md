@@ -71,14 +71,28 @@ The GUI consists of 3 panels. On the left is the _sensors panel_, the center is 
 
 _**Encoder Counts and Reset Button**_
 
+This section will display the current number of encoder counts for each wheel. The counts may be reset to zero by pressing the _Reset Encoder Counters_ button. If the _Encoder Stop Options_ is enabled on the right panel, the count is reset to zero. 
 
 _**Push Button State**_
+
+This field displays the current state of the on-board push button.
 
 
 _**Front Bumper States**_
 
+The current state of each bumper is displayed in these fields.
 
 _**Accelerometer Values**_
+
+The accelerometer section displays:
+
+* Accelerometer Bump Detection State
+
+  * After a bump event, the state is automatically reset after 1 second.
+
+* Orientation Of the Robot
+
+  * Flat, Tilt Up, Tilt Down, Tilt Left, Tilt Right
 
 _**Line Follower Values**_
 
@@ -99,4 +113,4 @@ _**Encoder/Stop Option Selector**_
 
 _**Board LED Toggle**_
 
-Tone Configuration and Play Tone Button
+_**Tone Configuration and Play Tone Button**_
