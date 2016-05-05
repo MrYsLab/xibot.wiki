@@ -80,7 +80,7 @@ This field displays the current state of the on-board push button.
 
 _**Front Bumper States**_
 
-The current state of each bumper is displayed in these fields.
+The current state of each bumper is displayed.
 
 _**Accelerometer Values**_
 
@@ -97,12 +97,19 @@ The accelerometer section displays:
 
 _**Line Follower Values**_
 
+The value for each of the 3 line sensors is displayed. The values range from 0 to 1023.
+
 ### _**The Robot Motion Control Panel**_
 
 _**Direction Push Buttons**_
 
-_**Motor Speed Controls**_
+* _Motion Buttons_
+  * The robot will move in the selected direction as long as the button is pressed. When a button is released the robot will brake using the _Stop Type_ selected on the right hand panel. Forward and reverse speeds are controlled by a single speed slider, and turning speeds are controlled by a separate slider.
+* The Stop Button
+  * Apply the selected _Stop Type_ to the motors.
 
+_**Motor Speed Controls**_
+A separate slider is for straight line motion (forward and reverse) and turning motion (left, right and spin).
 
 ### _**The Actuator and Options Selection Panel**_
 
