@@ -65,4 +65,38 @@ Proceed to invoking the [RedBot Controller](https://github.com/MrYsLab/xibot/wik
 
 ###**The GUI Controls**
 
-The GUI consists of 3 panels. On the left is the _sensors panel_, the center is the _motor control_ panel and right is the _actuator and options selection_ panel.
+The GUI consists of 3 panels. On the left is the _sensors panel_, the center is the _robot motion control_ panel and the right is the _actuator and options selection_ panel.
+
+### _**The Sensors Panel**_
+
+_**Encoder Counts and Reset Button**_
+
+
+_**Push Button State**_
+
+
+_**Front Bumper States**_
+
+
+_**Accelerometer Values**_
+
+_**Line Follower Values**_
+
+### _**The Robot Motion Control Panel**_
+
+_**Direction Push Buttons**_
+
+_**Motor Speed Controls**_
+
+
+### _**The Actuator and Options Selection Panel**_
+
+_**Robot ID Selector**_
+
+_**Stop Type Selector**_
+
+_**Encoder/Stop Option Selector**_
+
+_**Board LED Toggle**_
+
+Tone Configuration and Play Tone Button
