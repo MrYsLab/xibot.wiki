@@ -112,7 +112,7 @@ Keyboard keypresses may be used instead of the on-screen buttons. A key legend i
 
 _**Motor Speed Controls**_
 
-A separate slider is provided for straight line motion (forward and reverse) and turning motion (left, right and spin) is provided.
+A separate slider is provided for straight line motion (forward and reverse) and turning motion (left, right and spin).
 
 ### _**The Actuator and Options Selection Panel**_
 
