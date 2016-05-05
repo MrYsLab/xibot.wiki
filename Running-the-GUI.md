@@ -109,16 +109,29 @@ _**Direction Push Buttons**_
   * Apply the selected _Stop Type_ to the motors.
 
 _**Motor Speed Controls**_
+
 A separate slider is for straight line motion (forward and reverse) and turning motion (left, right and spin).
 
 ### _**The Actuator and Options Selection Panel**_
 
 _**Robot ID Selector**_
 
+This control selects the ID of the current robot associated with the GUI.
+
 _**Stop Type Selector**_
+
+Stop type can either be _coast_ or _full brake_.
 
 _**Encoder/Stop Option Selector**_
 
+The encoder/stop option allows one to select a maximum number of encoder ticks to be reached before the motors are automatically braked. Because of hysterisis, the number of ticks displayed in the encoder counts section may exceed the number selected.
+
+This acts as a _one-shot_ and the option will need to be rearmed for repeated use.
+
 _**Board LED Toggle**_
 
+This button toggle the board LED on and off.
+
 _**Tone Configuration and Play Tone Button**_
+
+Select the _tone frequency_ (in Hz) and _duration_ (milliseconds) and then press the _Play Tone button_ to hear a tone.
