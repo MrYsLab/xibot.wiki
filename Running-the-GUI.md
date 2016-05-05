@@ -93,7 +93,7 @@ The accelerometer section displays:
 * _X, Y and Z Axis Values_
   * Expressed as raw values, angular values or values in Gs.
 * _Axis Units Display Selection_
-  * Display units for the axis values.
+  * Select the _Display Units_ for the axis values using this control.
 
 _**Line Follower Values**_
 
