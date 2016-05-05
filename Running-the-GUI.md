@@ -86,13 +86,14 @@ _**Accelerometer Values**_
 
 The accelerometer section displays:
 
-* Accelerometer Bump Detection State
-
+* _Accelerometer Bump Detection State_
   * After a bump event, the state is automatically reset after 1 second.
-
-* Orientation Of the Robot
-
+* _Robot Orientation_
   * Flat, Tilt Up, Tilt Down, Tilt Left, Tilt Right
+* _X, Y and Z Axis Values_
+  * Expressed as raw values, angular values or values in Gs.
+* _Axis Units Display Selection_
+  * Display units for the axis values.
 
 _**Line Follower Values**_
 
