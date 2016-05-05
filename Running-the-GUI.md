@@ -108,7 +108,7 @@ _**Direction Push Buttons**_
 * The Stop Button
   * Apply the selected _Stop Type_ to the motors.
 
-Keyboard keypresses may be used instead of the on-screen button.
+Keyboard keypresses may be used instead of the on-screen buttons.
 
 _**Motor Speed Controls**_
 
