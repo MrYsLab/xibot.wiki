@@ -105,8 +105,9 @@ _**Direction Push Buttons**_
 
 * _Motion Buttons_
   * The robot will move in the selected direction as long as the button is pressed. When a button is released the robot will brake using the _Stop Type_ selected on the right hand panel. Forward and reverse speeds are controlled by a single speed slider, and turning speeds are controlled by a separate slider.
+
 * The Stop Button
-  * Apply the selected _Stop Type_ to the motors.
+  * Apply the selected Stop Type (right hand panel) to the motors.
 
 Keyboard keypresses may be used instead of the on-screen buttons.
 
