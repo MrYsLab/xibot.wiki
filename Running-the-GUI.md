@@ -60,3 +60,9 @@ In this example, the router is running on a computer at 192.168.2.182.
 Again the GUI should appear. 
 
 Proceed to invoking the [RedBot Controller](https://github.com/MrYsLab/xibot/wiki/Running-the-RedBot-Controller).
+
+![](https://github.com/MrYsLab/xibot/blob/master/documentation/images/xitk.png)
+
+###**The GUI Controls**
+
+The GUI consists of 3 panels. On the left is the _sensors panel_, the center is the _motor control_ panel and right is the _actuator and options selection_ panel.
