@@ -110,7 +110,7 @@ _**Direction Push Buttons**_
 
 Keyboard keypresses may be used instead of the on-screen buttons. A key legend is provided in the lower right portion of the GUI.
 
-**NOTE:** Depending on motor speed and other factors, the wheels may continue to spin after brakes are applied.
+**NOTE: Depending on motor speed and other factors, the wheels may continue to spin after brakes are applied. The encoder counts will increase until the motors fully stop turning**
 
 _**Motor Speed Controls**_
 
@@ -128,7 +128,7 @@ Stop type can either be _coast_ or _full brake_.
 
 _**Encoder/Stop Option Selector**_
 
-The encoder/stop option allows one to select a maximum number of encoder ticks to be reached before the motors are automatically braked. Because of hysterisis, after braking, the number of ticks displayed in the encoder counts section may exceed the number selected.
+The encoder/stop option allows one to select a maximum number of encoder ticks to be reached before the motors are automatically braked. When either motor achieves the value set, the brakes are applied. Because of hysterisis, after braking, the number of ticks displayed in the encoder counts section may exceed the number selected.
 
 This acts as a _one-shot_ and the option will need to be rearmed for repeated use.
 
