@@ -108,11 +108,11 @@ _**Direction Push Buttons**_
 * The Stop Button
   * Apply the selected Stop Type (right hand panel) to the motors.
 
-Keyboard keypresses may be used instead of the on-screen buttons.
+Keyboard keypresses may be used instead of the on-screen buttons. A key legend is provided in the lower right portion of the GUI.
 
 _**Motor Speed Controls**_
 
-A separate slider is for straight line motion (forward and reverse) and turning motion (left, right and spin) is provided.
+A separate slider is provided for straight line motion (forward and reverse) and turning motion (left, right and spin) is provided.
 
 ### _**The Actuator and Options Selection Panel**_
 
