@@ -55,3 +55,37 @@ In this example, the router is running on a computer at 192.168.2.182.
 
 ![](https://github.com/MrYsLab/xibot/blob/master/documentation/images/monitor2.png)
 
+
+The Monitor displays all published messages on the network that it is connected to. To filter the messages for one or more specific topics, modify [monitor.py](https://github.com/MrYsLab/xibot/blob/master/utilities/monitor.py) to subscribe to any messages of interest.
+
+**Code of interest before modification:**
+
+```
+def start_monitor():
+    """
+    Main function for the monitor
+    :return:
+    """
+    # noinspection PyShadowingNames
+
+    parser = argparse.ArgumentParser()
+
+    parser.add_argument('-r', dest='router_ip_address', default='None', help='Router IP Address')
+
+    args = parser.parse_args()
+    kw_options = {}
+
+    if args.router_ip_address != "None":
+        kw_options['router_ip_address'] = args.router_ip_address
+
+    my_mon = MyMonitor(**kw_options)
+    my_mon.set_subscriber_topic('')
+```
+
+Modifying the set_subscriber to subscribe to all robot1 messages:
+
+```
+my_mon.set_subscriber_topic('robot1')
+```
+
+You may add a call to set_subscriber for every topic you wish to monitor.
